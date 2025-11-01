@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='Main.css') }}">
+    <script src="{{ url_for('static', filename='Main.js') }}" defer></script>
+    <title>AI Search</title>
+</head>
+<body>
+    <h2>Ask AI</h2>
+    <input type="text" id="userInput" placeholder="Enter your query">
+    <button onclick="fetchAIResponse()">Get Answer</button>
+    <p id="response"></p>
+</body>
+</html>
